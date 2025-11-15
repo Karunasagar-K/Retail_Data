@@ -1,0 +1,16 @@
+Return_ID,Order_ID,Customer_ID,Product,Return_Reason,Return_Date,Refund_Status,Pickup_Address,Return_Amount
+R001,1001,C001,apple iphone13,Defective,15-07-2023,Done,221B Baker St London,$799
+R002,1002,C_002,samsung GALAXY s21,CHANGED mind,2023/07/20,Processing,Sector-21 Noida,?1200
+R003,1004,C004,oneplus NORD,Late Delivery,2023.07.22,in progress,mumbai,499
+R004,1005,,nokia 3310,not as described,20.07.2023,Completed,delhi-4,Rs 49
+R005,1006,C006,xiaomi note 12 pro,Wrong product,07/25/2023,,hyderabad,899.99
+R006,1007,C007,VIVO V25,Damaged Box,July 26 2023,PENDING,chennai,$375
+R007,1008,C008,iphone 14 pro max,FRAUD,2023/07/28,Unknown,New Delhi,1099 USD
+R008,1010,C010,Motorola Edge-40,Misplaced,25.07.2023,,N/A,550
+R009,1011,C011,LG Velvet,battery issue,18-06-2023,requested,pune#city,?35000
+R010,1012,C012,Realme X50,heating issue,06.07.2023,pending,sector-56 gurgaon,USD 399
+R011,1013,C013,Asus ROG Phone,Overheating,2023-07-10,Done,bangalore!,Rs.59999
+R012,1014,C014,Google Pixel 6a,screen defect,15/07/2023,Issued,Hyderabad$,$449
+R013,1015,C015,Sony Xperia 5,Late,15-07-2023,completed,coimbatore@,Rs 65000
+R014,,,,,,null,,
+R015,1009,C009,"iPhone, 14 Pro Max",FRAUD,2023/07/28,Processing,Gotham City,$1099
